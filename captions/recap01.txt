@@ -1,0 +1,12 @@
+=== Weekly recap 01: v/recap01.mp4 (72 s) ===
+TITLE: Top 5 AI Stories This Week: Riemann, $81B IPO #shorts
+DESCRIPTION:
+The top 5 AI news stories of the week, checked and sourced: a claimed AI-assisted Riemann proof, the biggest IPO ever, cancer signs found early, a voice-clone scammer jailed, and AI stroke scans in Alaska.
+#5 Alaska AI stroke scans (REPORTED) - STAT News: https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/
+#4 AI voice-clone scam, 47 months (CONFIRMED) - US Justice Dept.: https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer
+#3 Bladder cancer signs up to 5 years early (CONFIRMED, study) - Univ. of Plymouth via ScienceDaily: https://www.sciencedaily.com/releases/2026/11/261120075604.htm
+#2 Anthropic raises $81.3B, biggest IPO ever (REPORTED) - NPR: https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price ; Al Jazeera: https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time
+#1 Claimed AI-assisted Riemann hypothesis proof, still being checked (REPORTED) - TechCrunch: https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/ ; Nature: https://www.nature.com/articles/d41586-026-03812-7
+Photos: Wikimedia Commons, credited on screen. Voice: AI narration. Not financial advice.
+Disclosure: this video's script was written with help from Claude, made by Anthropic, which appears in stories #1 and #2.
+#AI #AINews #TopAI #AIFactDesk
