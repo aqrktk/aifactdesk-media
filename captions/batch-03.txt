@@ -4,7 +4,7 @@ Repo files: v/day10.mp4 ... v/day15.mp4. Pin a comment with the question from th
 Photos: Wikimedia Commons, credited on screen. "Illustrative photo" = not the actual people or place in the story. Voice: AI narration.
 
 === Day 10: v/day10.mp4 (Riemann proof) ===
-TITLE: AI Solves Math's 167-Year-Old Mystery? #shorts
+TITLE: AI May Have Solved a 167-Year-Old Math Mystery #shorts
 DESCRIPTION:
 A mathematician says he and Claude AI proved the Riemann hypothesis, a $1 million math problem; experts are still checking it.
 Levent Alpöge (Anthropic) announced the claimed proof on 20 Nov 2026 as about 17 million lines of Lean code. Independent checkers report the code compiles; mathematicians say it still needs rigorous checking. The same day, Stanford's Ravi Vakil posted a human-only proof by Alessandro Masullo of a related version.
@@ -29,6 +29,7 @@ TITLE: Biggest IPO Ever: AI Company Raises $81.3B #shorts
 DESCRIPTION:
 Anthropic, the maker of Claude AI, raised $81.3 billion in the biggest IPO in history.
 Shares were priced at $83 on Nasdaq (ticker ANT), beating SpaceX's $75 billion IPO record from earlier this year. The IPO price valued the company at about $1.5 trillion. Not financial advice.
+Disclosure: this video's script was written with help from Claude, made by Anthropic, the company in this story.
 Sources:
 NPR: https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price
 Al Jazeera: https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time
