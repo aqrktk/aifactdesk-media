@@ -1,0 +1,9 @@
+Batch 03 verification log (checked 27 Nov 2026)
+Day 10 Riemann: TechCrunch 20 Nov (Fernholz), Nature 20 Nov upd. 23 Nov (Castelvecchi). Label REPORTED: claim; Lean code compiles per independent checkers; not peer-reviewed. "~17 million lines": volunteer count reported by A. Maier's Substack and Smithsonian headline.
+Day 11 Bladder: ScienceDaily/Univ. of Plymouth 21 Nov; World Today Journal 23 Nov; IEEE TBME paper. CONFIRMED (primary).
+Day 12 IPO: NPR 18 Nov, Al Jazeera 19 Nov. $81.3B, $83/share, Nasdaq ANT, beats SpaceX $75B. Nature notes valuation fell on 19 Nov, so video says "IPO price valued".
+Day 13 Alaska: STAT News 24 Nov (single credible outlet) - REPORTED. Five neurointerventionalists, six grant hospitals, $3.2M state funding, doctor reviews every output.
+Day 14 Scam: DOJ SDFL release 24 Nov (primary), Dexerto 24 Nov, TechTimes 26 Nov. CONFIRMED. Safety tip is our own general advice.
+Day 15 Glasses: UC3M release on EurekAlert 25 Nov (primary), Scienmag 25 Nov. CONFIRMED, in development.
+Rejected: Coimbatore/Bihar AI (vendor blog, no sources), Mayo pancreas AI (May 2026), prion antibiotics (June), Japan robot guides (2025), NHS breast trial (Feb 2025), Bristol walker/AI rice/Bangladesh students (older than 7 days, low wow).
+Note: Days 10 and 12 are about Anthropic/Claude; the narration tool family is related, disclosed in Day 10 caption.

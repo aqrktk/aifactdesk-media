@@ -1,0 +1,64 @@
+AI FACT DESK - Batch 3 (Days 10-15) - copy and paste when uploading
+Slot: second daily post, 4 AM Dubai (7 PM US Eastern). Suggested order: Day 10 = 29 Nov, Day 11 = 30 Nov, Day 12 = 1 Dec, Day 13 = 2 Dec, Day 14 = 3 Dec, Day 15 = 4 Dec.
+Repo files: v/day10.mp4 ... v/day15.mp4. Pin a comment with the question from the end of the video.
+Photos: Wikimedia Commons, credited on screen. "Illustrative photo" = not the actual people or place in the story. Voice: AI narration.
+
+=== Day 10: v/day10.mp4 (Riemann proof) ===
+TITLE: AI Solves Math's 167-Year-Old Mystery? #shorts
+DESCRIPTION:
+A mathematician says he and Claude AI proved the Riemann hypothesis, a $1 million math problem; experts are still checking it.
+Levent Alpöge (Anthropic) announced the claimed proof on 20 Nov 2026 as about 17 million lines of Lean code. Independent checkers report the code compiles; mathematicians say it still needs rigorous checking. The same day, Stanford's Ravi Vakil posted a human-only proof by Alessandro Masullo of a related version.
+Sources:
+TechCrunch: https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/
+Nature: https://www.nature.com/articles/d41586-026-03812-7
+Disclosure: this video's script was written with help from Claude, the AI in this story.
+#AI #AINews #Math #AIFactDesk
+
+=== Day 11: v/day11.mp4 (Bladder cancer) ===
+TITLE: AI Spots Cancer Signs 5 Years Early #shorts
+DESCRIPTION:
+AI found bladder cancer warning signs in health records up to five years before diagnosis.
+University of Plymouth researchers trained the model on records of nearly 70,000 patients. It caught 85% of bladder cancer cases and correctly cleared 91% of people without it. It is a study, not yet used in clinics, and needs more testing.
+Sources:
+ScienceDaily (University of Plymouth): https://www.sciencedaily.com/releases/2026/11/261120075604.htm
+Study: IEEE Transactions on Biomedical Engineering, 2026, DOI 10.1109/TBME.2026.3658230
+#AI #AINews #Cancer #AIFactDesk
+
+=== Day 12: v/day12.mp4 (Anthropic IPO) ===
+TITLE: Biggest IPO Ever: AI Company Raises $81.3B #shorts
+DESCRIPTION:
+Anthropic, the maker of Claude AI, raised $81.3 billion in the biggest IPO in history.
+Shares were priced at $83 on Nasdaq (ticker ANT), beating SpaceX's $75 billion IPO record from earlier this year. The IPO price valued the company at about $1.5 trillion. Not financial advice.
+Sources:
+NPR: https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price
+Al Jazeera: https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time
+#AI #AINews #Anthropic #AIFactDesk
+
+=== Day 13: v/day13.mp4 (Alaska stroke AI) ===
+TITLE: AI Stroke Scans: Alaska Has Only 5 Clot Doctors #shorts
+DESCRIPTION:
+Alaska uses AI to read stroke brain scans at small hospitals and alert one of its five clot-removal specialists.
+Six hospitals use RapidAI software now, and the state gave $3.2 million to expand it statewide. A doctor still reviews every AI result. Reported by STAT News.
+Source:
+STAT News: https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/
+#AI #AINews #Health #AIFactDesk
+
+=== Day 14: v/day14.mp4 (AI voice-clone scam) ===
+TITLE: AI Voice Clone Scam: 47 Months in Prison #shorts
+DESCRIPTION:
+A Florida man used an AI clone of streamer N3on's voice to scam a crypto project out of about $260,000.
+David Anthony Sanchez, 36, was sentenced to 47 months in federal prison, the US Attorney's Office for the Southern District of Florida said on 24 Nov 2026. Tip: if a familiar voice asks for money, check with them another way first.
+Sources:
+US Justice Department: https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer
+Dexerto: https://www.dexerto.com/kick/florida-man-sentenced-to-nearly-4-years-after-impersonating-n3on-in-260k-ai-voice-scam-3431117
+#AI #AINews #Scam #AIFactDesk
+
+=== Day 15: v/day15.mp4 (Smart glasses) ===
+TITLE: AI Glasses for Blind People Find Your Umbrella #shorts
+DESCRIPTION:
+Universidad Carlos III de Madrid is building AI smart glasses that help blind people find things.
+Ask "where's my umbrella?" and the assistant watches the camera and tells you when it appears; if the view is unclear, it says so. A second project lets deaf people sign to a camera and get answers from an AI avatar in Spanish Sign Language. Both are in development.
+Sources:
+UC3M via EurekAlert: https://www.eurekalert.org/news-releases/1153432
+Scienmag: https://scienmag.com/uc3m-teams-develop-smart-glasses-and-sign-language-ai-for-accessibility/
+#AI #AINews #Accessibility #AIFactDesk
