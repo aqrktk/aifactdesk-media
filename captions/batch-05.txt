@@ -1,0 +1,112 @@
+=== Scam Alert | YouTube 2026-12-05 21:00 Dubai (GMT+4) ===
+TITLE: AI Scam Ads: EU Says Meta Failed to Stop Billions of Views
+TAGS: AI, AI news, AIScams, Meta, Deepfakes
+DESCRIPTION:
+AI scam ads: the European Commission preliminarily found on 3 December 2026 that Meta breached the Digital Services Act by failing to protect Facebook and Instagram users from scam ads.
+
+The Commission says millions of scam ads generated billions of impressions in the EU, including ads using AI-generated or manipulated content impersonating public figures to push fake investments. If confirmed, a fine can reach up to 6% of worldwide annual turnover. This is a preliminary finding: Meta can reply, and it rejects the findings, saying it removed 159 million scam ads since last year. Tip: never trust a celebrity ad asking you to invest.
+
+Sources:
+https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670
+https://www.digitaltrends.com/social-media/meta-let-ai-scam-ads-rack-up-billions-of-views-the-eu-just-put-it-on-notice-and-other-countries-need-to-catch-up/
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #AIScams #AIFactDesk
+
+=== Day 23 | YouTube 2026-12-08 18:00 Dubai (GMT+4) ===
+TITLE: AI Hackers Hit Canada's Government: 125,000 Files
+TAGS: AI, AI news, CyberSecurity, Canada, Hacking
+DESCRIPTION:
+AI hacking: Canada says attackers who appeared to use AI tools breached its export permit system (NEXCOL), compromising roughly 125,000 documents.
+
+Foreign Minister Anita Anand said about 4,600 people and organisations were affected. The breach was discovered on 25 November, and officials warned some public websites and services could go offline. The attackers have not been named. Protect yourself: use two-factor login and install security updates quickly.
+
+Sources:
+https://www.ctvnews.ca/politics/article/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/
+https://www.wcax.com/2026/12/01/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/
+https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #CyberSecurity #AIFactDesk
+
+=== Day 24 | YouTube 2026-12-09 04:00 Dubai (GMT+4) ===
+TITLE: AI Data Center Deal: Bitcoin Miner Signs $7.2B Lease
+TAGS: AI, AI news, DataCenters, Bitcoin, AIBusiness
+DESCRIPTION:
+AI data centers: bitcoin miner Hut 8 signed an 18-year, $7.2 billion lease to build an AI data center for an unnamed frontier AI developer.
+
+The site has about 200 megawatts of power, with the build-out targeted for Q2 2027. If both 10-year renewal options are used, the deal could reach about $21.3 billion. Hut 8 shares rose over 12% in early trading.
+
+Sources:
+https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243
+https://www.bisnow.com/news/national/data-center/hut-8-lands-7-b-data-center-lease-deepens-trump-family-ties-settles-lawsuit
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #DataCenters #AIFactDesk
+
+=== Day 25 | YouTube 2026-12-09 18:00 Dubai (GMT+4) ===
+TITLE: Character.AI Chats for Sale: 21 Million Accounts
+TAGS: AI, AI news, Privacy, CharacterAI, AIChatbots
+DESCRIPTION:
+AI privacy: bankrupt Character.AI's user data from about 21 million US accounts, including chats, IP addresses and location data, is up for sale for $10 million.
+
+More than 2.1 million of the accounts belong to minors. Attorneys general from 41 states and D.C. are trying to block the sale. Tip: never tell a chatbot anything you would not post in public.
+
+Sources:
+https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+https://www.newsweek.com/character-ai-bankruptcy-childrens-data-sale-states-12769233
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #Privacy #AIFactDesk
+
+=== Day 26 | YouTube 2026-12-10 04:00 Dubai (GMT+4) ===
+TITLE: AI Hacked UK's Hardest Cyber Test 12 Out of 12 Times
+TAGS: AI, AI news, CyberSecurity, OpenAI, AISafety
+DESCRIPTION:
+AI hacking: OpenAI's GPT-6.2 Astra solved the UK AI Security Institute's hardest cyber range, Zero Energy, in all 12 runs.
+
+The range is a simulated company network. Safeguards were switched off for the test, and AISI notes a misconfiguration gave the models extra access at the start. The fastest solve took about 5 hours 18 minutes at an estimated cost of about $50. The UK's NCSC says organisations must urgently reassess their resilience.
+
+Sources:
+https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date
+https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #CyberSecurity #AIFactDesk
+
+=== Day 27 | YouTube 2026-12-10 18:00 Dubai (GMT+4) ===
+TITLE: AI National Emergency? Sanders Wants AI Paused
+TAGS: AI, AI news, AIPolicy, Sanders, Superintelligence
+DESCRIPTION:
+AI regulation: Sen. Bernie Sanders declared AI a national emergency on 2 December and called for legislation that pauses advanced AI and bans superintelligence.
+
+In his speech he cited a poll saying 70% of Americans oppose AI data centers in their communities. It is a proposal: Congress has not voted on it.
+
+Sources:
+https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/
+https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #AIPolicy #AIFactDesk
+
+=== Day 28 | YouTube 2026-12-11 04:00 Dubai (GMT+4) ===
+TITLE: AI Encryption Alarm: 9 Tech Giants Say Upgrade Now
+TAGS: AI, AI news, Encryption, CyberSecurity, PostQuantum
+DESCRIPTION:
+AI and encryption: nine tech companies, including Amazon, Apple, Google, Microsoft and OpenAI, urged everyone to move to post-quantum encryption as soon as possible.
+
+US companies told the government their newest AI systems can solve the hard math behind today's encryption. The NSA is calling for a faster switch for national security systems, and officials say there is no immediate, widespread threat. Disclosure: this video's script was written with help from Claude, made by Anthropic, one of the companies that signed the statement.
+
+Sources:
+https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+
+Voice: AI narration. Photos credited on screen.
+Follow @aifactdesk for verified AI news daily.
+#AI #AINews #Encryption #AIFactDesk
