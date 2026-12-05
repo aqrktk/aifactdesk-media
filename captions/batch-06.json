@@ -1,0 +1,86 @@
+{
+ "29": {
+  "when": "2026-12-11 18:00",
+  "title": "AI Hacker Hit Perplexity: 48,000 Attacks in 13 Minutes",
+  "desc": "AI hacking: Perplexity says an autonomous AI agent hit it with about 48,000 requests in 13 minutes, hunting for cloud keys to powerful AI models on Amazon Bedrock.\n\nPerplexity says the attack was blocked and nothing was taken from its systems. In one campaign the AI created 276 follow-up tasks on its own. Perplexity says the attacker's own logs suggest two other, unnamed companies were breached, but cautions those logs may overstate the access. The attacker has not been identified. This is Perplexity's own account.\n\nSources:\nhttps://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/\nhttps://yourstory.com/ai-story/48000-requests-in-13-minutes-how-perplexity-fought-off-an-ai-powered-cyberattack\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #CyberSecurity #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "CyberSecurity",
+   "Perplexity",
+   "AIAgents"
+  ]
+ },
+ "30": {
+  "when": "2026-12-12 04:00",
+  "title": "AI Coding Startup Cognition Now Worth $78 Billion",
+  "desc": "AI coding: Cognition, maker of the AI coding agent Devin, raised more than $3 billion at a $78 billion valuation on 3 December 2026.\n\nThe company says its revenue run-rate grew from nearly $900 million to over $1.4 billion since its last round. The round was led by Avenir, with Founders Fund, General Catalyst, Khosla Ventures and Lightspeed.\n\nSources:\nhttps://cognition.com/blog/cognition-at-78b\nhttps://www.techloy.com/brief/ai-coding-startup-cognition-raises-3b-at-78b-valuation-qqjxuv/\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #AICoding #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AICoding",
+   "Devin",
+   "AIBusiness"
+  ]
+ },
+ "31": {
+  "when": "2026-12-12 18:00",
+  "title": "AI Scam Alert: DoorDash Hacked With AI Tools",
+  "desc": "AI scam alert: DoorDash says attackers using automated AI tools accessed customer contact details, including names, emails, phone numbers and delivery addresses.\n\nBNN Bloomberg reports the activity ran from 22 October to 25 November. DoorDash says no passwords, payment card numbers or full bank details were accessed, and it has no evidence the data has been misused. It has not said how many people were affected. Scammers can use details like these to make fake messages look real. Tip: DoorDash says it will never ask for your password or sign-in code.\n\nSources:\nhttps://help.doordash.com/en-us/consumers/article/november-2026-security-incident\nhttps://www.bnnbloomberg.ca/business/company-news/2026/12/03/doordash-says-customer-data-exposed-in-ai-assisted-cyber-breach/\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #AIScams #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIScams",
+   "DoorDash",
+   "DataBreach"
+  ]
+ },
+ "32": {
+  "when": "2026-12-13 04:00",
+  "title": "Anti-AI Font: Humans Can Read It, AI Scrapers Can't",
+  "desc": "Anti-AI font: Australia's RMIT University introduced Sans AI, a machine-resistant font that looks normal to people but turns into scrambled codes for AI scrapers.\n\nEach character is replaced with a hidden code that only the matching font maps back to the right letter. It works through a Chrome extension and a PDF converter, and runs on your own computer. Limits: text recognition on screenshots can still read it, and copying, search and translation may be affected. Designed by Public Letters in Helsinki.\n\nSources:\nhttps://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai\nhttps://designcompass.org/en/2026/12/03/rmit-sans-ai-machine-resistant-font/\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #AIPrivacy #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIPrivacy",
+   "Fonts",
+   "AIScraping"
+  ]
+ },
+ "33": {
+  "when": "2026-12-13 18:00",
+  "title": "AI Deepfakes: McKellen, Winslet Want to Own Their Faces",
+  "desc": "AI deepfakes: Ian McKellen, Kate Winslet, Cate Blanchett, Judi Dench and thousands of others signed an open letter from the actors' union Equity asking the UK to bring in personality rights.\n\nThe rights would let anyone control their face, voice, mannerisms and likeness and block malicious AI digital replicas. The letter went to Culture Secretary Lisa Nandy on 30 November 2026. The UK government says it will open a consultation on digital replicas before the end of 2026. It is a letter, not a law.\n\nSources:\nhttps://www.euronews.com/2026/11/30/judi-dench-and-cate-blanchett-among-actors-urging-uk-government-to-take-action-on-maliciou\nhttps://www.thewrap.com/culture-lifestyle/culture/ai-deepfakes-uk-cate-blanchett-ian-mckellen-kate-winslet/\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #Deepfakes #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "Deepfakes",
+   "AIActors",
+   "UK"
+  ]
+ },
+ "34": {
+  "when": "2026-12-14 04:00",
+  "title": "AI Movie in Theaters: Every Image Made by AI",
+  "desc": "AI movie: Gods Don't Give Gifts, a sci-fi film whose every image was made with generative AI, opened in a limited Los Angeles run, billed as the first major theatrical release of a fully AI feature.\n\nDirector Zack London says about 31 people worked on it, and the voices and music are human. It was produced by AI studio Fable, and a wider release is planned for January.\n\nSources:\nhttps://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/\nhttps://futurism.com/artificial-intelligence/first-fully-ai-movie-mpa-academy-award.md\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #AIMovie #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIMovie",
+   "AIFilm",
+   "GenerativeAI"
+  ]
+ },
+ "35": {
+  "when": "2026-12-14 18:00",
+  "title": "AI Nude Apps Banned in EU: Fines Up to €35 Million",
+  "desc": "AI deepfakes: from 2 December 2026 the EU AI Act bans AI systems that create sexual or intimate images, videos or audio of real people without consent, including so-called nudify apps.\n\nThe ban covers companies that offer these apps in the EU and anyone who uses them for this purpose. Fines can reach €35 million or 7% of worldwide annual turnover. The Commission has also asked Google Play, Apple's App Store, Google Search and Meta for information about nudify apps on their platforms.\n\nSources:\nhttps://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en\nhttps://www.brusselstimes.com/2433296/eu-bans-non-consensual-ai-generated-nudes-amid-gender-violence-pushback\n\nVoice: AI narration. Photos credited on screen.\nFollow @aifactdesk for verified AI news daily.\n#AI #AINews #Deepfakes #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "Deepfakes",
+   "EUAIAct",
+   "AIScams"
+  ]
+ }
+}
