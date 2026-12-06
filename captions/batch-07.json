@@ -1,0 +1,98 @@
+{
+ "36": {
+  "when": "2026-12-15 04:00",
+  "title": "Nvidia CEO Admits AI Chips Smuggled Into China",
+  "desc": "AI chips: Nvidia CEO Jensen Huang told the US Senate Banking Committee on 3 December 2026: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\"\n\nHuang said leakage can happen in a multi-tier supply chain despite know-your-customer checks, and that new servers can sit for months before installation. He said he does not believe Megaspeed diverted chips to China. The hearing was titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls.\"\n\nSources:\nhttps://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china\nhttps://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #Nvidia #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "Nvidia",
+   "AIChips",
+   "JensenHuang"
+  ]
+ },
+ "37": {
+  "when": "2026-12-15 18:00",
+  "title": "AI Voice Clone Scam: Police Warn Families",
+  "desc": "AI scam alert: the Philippine National Police warned on 4 December 2026 that criminals use AI to clone the voice of a relative or friend, fake an emergency and push victims to send money fast.\n\nPNP chief Police General Jose Melencio Nartatez Jr. said the PNP Anti-Cybercrime Group is investigating. Interpol has warned that scammers may need only a few seconds of recorded audio. Police advice: do not act on unexpected calls asking for money or personal details, even if the voice sounds familiar. Contact the person yourself on a separate, trusted channel first.\n\nSources:\nhttps://tribune.net.ph/2026/12/04/pnp-warns-public-vs-ai-powered-voice-cloning-scam\nhttps://maharlika.tv/pnp-warns-public-against-ai-powered-voice-cloning-scams-targeting-unsuspecting-victims/\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIScams #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIScams",
+   "VoiceCloning",
+   "Deepfakes"
+  ]
+ },
+ "38": {
+  "when": "2026-12-16 04:00",
+  "title": "AI Agents Beat Top Human Methods on 45 of 48 Tasks",
+  "desc": "AI research: in FantasticML, a new benchmark led by UC Berkeley with Princeton, Stanford, CMU and MIT, at least one AI agent beat the best published human method on 45 of 48 open machine-learning research tasks.\n\nClaude Fable 5.2 scored 34.7 overall, ahead of the best human methods at 28.9. Caveats: it is a preprint, not peer reviewed; expert reviewers found most winning methods recombined existing techniques; the best agent scored below half marks on 37 of 48 tasks.\n\nSources:\nhttps://fantastic-ml.com/\nhttps://scienceunderway.com/articles/claude-and-gpt-agents-beat-human-ml-methods-mostly-by-recombining-ideas\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIResearch #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIResearch",
+   "AIAgents",
+   "MachineLearning"
+  ]
+ },
+ "39": {
+  "when": "2026-12-16 18:00",
+  "title": "AI Songs Lose YouTube Subscription Pay",
+  "desc": "AI music: YouTube announced on 4 December 2026 that fully AI-generated tracks are being cut out of its music subscription payouts. They can still earn ad revenue.\n\nYouTube is also rolling out a vocal likeness detection tool that scans for AI content imitating a participating artist's singing voice. The artist chooses whether to request removal or leave it up. YouTube has not said how it decides a track is fully AI.\n\nSources:\nhttps://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/\nhttps://www.ibtimes.co.uk/youtube-ai-music-subscription-payouts-voice-detection-1836900\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIMusic #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIMusic",
+   "Deepfakes",
+   "YouTube"
+  ]
+ },
+ "40": {
+  "when": "2026-12-17 04:00",
+  "title": "AI vs Cancer: 1 Million Virtual Experiments",
+  "desc": "AI and cancer: Google DeepMind's open model CellGemma ran more than a million virtual simulations, screening about 15,000 drugs and nearly 20,000 genes, to find ways to make tumor cells easier targets.\n\nIn the lab, drugs it prioritized raised a target protein on thyroid cancer cell lines, and GPNMB-targeting CAR T cells then eliminated those cells, which they could not do alone. This is a laboratory proof of concept, not a treatment. CellGemma was trained on more than 564 million cell states and is released openly.\n\nSources:\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nhttps://interestingengineering.com/ai-robotics/google-cellgemma-cancer-drug-discovery\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIHealth #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIHealth",
+   "Cancer",
+   "DeepMind"
+  ]
+ },
+ "41": {
+  "when": "2026-12-17 18:00",
+  "title": "AI Safety: Anthropic Delays Its Next AI Model",
+  "desc": "AI safety: Anthropic delayed pretraining of its next frontier model by at least six weeks, from November to January, and is moving more than 100 employees into safety and security work.\n\nCEO Dario Amodei announced it in the essay \"We Must Pace the Frontier, Part 2\" and called for a binding AI law that could let governments block model releases. Anthropic says the pause could be extended. Note: AI Fact Desk videos are made with help from AI tools, including Anthropic's Claude.\n\nSources:\nhttps://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/\nhttps://yourstory.com/ai-story/anthropic-pushes-back-ai-model-launch-to-focus-on-safety\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AISafety #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AISafety",
+   "Anthropic",
+   "Claude"
+  ]
+ },
+ "42": {
+  "when": "2026-12-18 04:00",
+  "title": "AI Startup Raises $1.2 Billion in First Round",
+  "desc": "AI money: Discovery Loop, the new startup of former Google chief scientist Jeff Dean, raised a $1.2 billion seed round, announced 2 December 2026.\n\nRadical Ventures and Khosla Ventures led, with Lightspeed, Kleiner Perkins and Alphabet. More than 200 angels joined, including Geoffrey Hinton, Yann LeCun and Fei-Fei Li (per TechCrunch). The company has 43 employees and is a public benefit corporation; TechRepublic reports it aims to use AI agents that improve themselves, starting with AI research.\n\nSources:\nhttps://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/\nhttps://www.techrepublic.com/article/news-jeff-dean-discovery-loop-1-2-billion-seed/\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIStartups #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIStartups",
+   "JeffDean",
+   "AIBusiness"
+  ]
+ },
+ "recap02": {
+  "when": "2026-12-15 12:00",
+  "title": "Top 5 AI Stories You Missed: AI Hacker, $78B Bet",
+  "desc": "Top 5 AI stories you might have missed, all verified: an AI hacker, a $78 billion AI coder, the DoorDash AI hack, the EU ban on nudify apps and the first all-AI movie in theaters.\n\n#5 Gods Don't Give Gifts, billed as the first fully AI feature film, opened in Los Angeles on 4 December (CBS News).\n#4 Cognition, maker of Devin, raised $3B+ at a $78B valuation (Cognition, Techloy).\n#3 DoorDash says attackers using AI tools accessed customer contact details; no passwords or cards (DoorDash, BNN Bloomberg).\n#2 The EU AI Act bans nudify apps from 2 December; fines up to EUR 35M or 7% of turnover (European Commission).\n#1 Perplexity says an autonomous AI agent sent about 48,000 attack requests in 13 minutes; nothing taken from Perplexity (BleepingComputer).\n\nSources:\nhttps://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/\nhttps://cognition.com/blog/cognition-at-78b\nhttps://help.doordash.com/en-us/consumers/article/november-2026-security-incident\nhttps://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en\nhttps://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/\n\nVoice: AI narration. Photos credited on screen.\nSubscribe to @aifactdesk: one verified AI story every day.\n#AI #AINews #AIRecap #AIFactDesk",
+  "tags": [
+   "AI",
+   "AI news",
+   "AIRecap",
+   "CyberSecurity",
+   "Deepfakes"
+  ]
+ }
+}
