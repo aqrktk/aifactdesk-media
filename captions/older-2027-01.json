@@ -1,0 +1,102 @@
+{
+ "old-49": {
+  "title": "Bill Gates: Many Jobs Will Disappear",
+  "desc": "AI and jobs: in an open letter to the incoming US Congress, Bill Gates wrote that \"many jobs will disappear, some permanently\" and asked lawmakers to act on AI in their first 100 days.\n\nHis seven steps include retraining support and tracking AI-driven job losses, safety testing and incident reporting for powerful AI models, safeguards for AI companions used by children, and AI defenses against cyber and biological threats (Newsweek; IBTimes UK, 4 Dec 2026).\n\nSources:\nhttps://newsweek.com/bill-gates-hands-congress-7-step-ai-plan-many-jobs-will-disappear-12793897\nhttps://www.ibtimes.co.uk/bill-gates-ai-job-loss-congress-policy-1836791\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIJobs #AIFactDesk",
+  "date": "Jan 3, 2027"
+ },
+ "old-44": {
+  "title": "He Was the Only Volunteer for an AI-Made Drug",
+  "desc": "AI medicine: Insilico Medicine says it completed first-in-human dosing of ISM9528, an AI-designed oral non-opioid pain candidate, in Abu Dhabi. CEO Alex Zhavoronkov was the single healthy volunteer.\n\nSingle doses of 25, 45 and 90 mg were given on days 1, 4 and 7 at Yas Clinic Khalifa City under UAE approval (trial NCT07932041). Preliminary data: exposure rose with dose, half-life about 9 hours. This is an early exploratory test, not an approved medicine, and it has not shown that the drug works.\n\nSources:\nhttps://www.webull.com/news/16024408375501824\nhttps://eu.36kr.com/en/p/4095891815744005\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIHealth #AIFactDesk",
+  "date": "Jan 4, 2027"
+ },
+ "old-54": {
+  "title": "AI Found a Car Fault Just by Listening",
+  "desc": "AI wow: a car owner with no mechanical knowledge recorded about two minutes of a strange throbbing noise at 20 mph, and Claude identified a likely failing rear wheel bearing, TechRadar and GadgetReview reported on 3 December 2026.\n\nClaude produced a spectrogram analysis after about 18 minutes. The owner says a mechanic confirmed the diagnosis the next day; that confirmation comes from the owner's Reddit post. One success does not make AI a mechanic: get a physical inspection. Disclosure: this channel is made with help from Claude, the AI in this story, made by Anthropic.\n\nSources:\nhttps://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis\nhttps://www.gadgetreview.com/claude-diagnoses-car-problem-from-just-2-minutes-of-audio-and-a-mechanic-confirms-it-was-right\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIWow #AIFactDesk",
+  "date": "Jan 5, 2027"
+ },
+ "old-50": {
+  "title": "AI Got Blamed for 20,992 Job Cuts in a Month",
+  "desc": "AI job cuts: US employers attributed 20,992 announced job cuts to artificial intelligence in November 2026, up from 1,265 in October, according to the Challenger, Gray & Christmas report released 3 December.\n\nAI was cited in 28% of November's 75,321 announced US job cuts. Most companies citing AI were outside tech; insurers had their highest monthly cuts on record. Year to date, AI has been cited for 142,393 cuts in 2026 (CFO Dive; Outsource Accelerator). These are announced plans, not confirmed layoffs. Figures are for November 2026; newer monthly reports may differ.\n\nSources:\nhttps://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/\nhttps://news.outsourceaccelerator.com/challenger-november-2026-job-cuts/\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIJobs #AIFactDesk",
+  "date": "Jan 6, 2027"
+ },
+ "old-40": {
+  "title": "1 Million Virtual Tests, Then Cancer Cells Died",
+  "desc": "AI and cancer: Google DeepMind's open model CellGemma ran more than a million virtual simulations, screening about 15,000 drugs and nearly 20,000 genes, to find ways to make tumor cells easier targets.\n\nIn the lab, drugs it prioritized raised a target protein on thyroid cancer cell lines, and GPNMB-targeting CAR T cells then eliminated those cells, which they could not do alone. This is a laboratory proof of concept, not a treatment. CellGemma was trained on more than 564 million cell states and is released openly.\n\nSources:\nhttps://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/\nhttps://interestingengineering.com/ai-robotics/google-cellgemma-cancer-drug-discovery\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIHealth #AIFactDesk",
+  "date": "Jan 7, 2027"
+ },
+ "old-47": {
+  "title": "China Showed a Robot Soldier With Robot Wolves",
+  "desc": "AI robots: Chinese state TV (CCTV) aired footage on 3 December 2026 of a humanoid military robot that crawls, places a dummy demolition charge and signals small robot wolves, Reuters reported.\n\nThree small quadruped robot wolves were shown for unmanned demolition and could in theory carry explosives (Interesting Engineering). The robots were reported for a public debut at Airshow China in Zhuhai. It is not clear whether any military unit uses them. Photos shown are illustrative, not the Chinese robots.\n\nSources:\nhttps://koreatimes.co.kr/world/20261204/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show\nhttps://interestingengineering.com/ai-robotics/china-humanoid-soldier-robot-wolves\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIRobots #AIFactDesk",
+  "date": "Jan 8, 2027"
+ },
+ "old-55": {
+  "title": "AI Puzzle Scores Jumped From 24% to 91%",
+  "desc": "AI record: Yi-Chia Chen of Fields Model scored 91.25% on the private ARC-AGI-2 evaluation and won the ARC Prize 2026 grand prize, results posted in December 2026. The 2025 winning score was 24.03%.\n\n3,543 teams entered ARC-AGI-2. Four teams cleared the 85% grand-prize mark under Kaggle compute limits with no internet access. ARC puzzles are designed to be easy for people and hard for AI (UltraThink; N Global News). The puzzle graphic in the video is an illustration, not a real ARC task.\n\nSources:\nhttps://ultrathink.ai/news/arc-prize-2026-yi-chia-chen\nhttps://nglobenews.com/en/article/arc-prize-2026-grand-prize-four-teams-85-percent-2026-12-06\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIRecords #AIFactDesk",
+  "date": "Jan 9, 2027"
+ },
+ "old-36": {
+  "title": "Nvidia's Boss Admits AI Chips Get Smuggled",
+  "desc": "AI chips: Nvidia CEO Jensen Huang told the US Senate Banking Committee on 3 December 2026: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\"\n\nHuang said leakage can happen in a multi-tier supply chain despite know-your-customer checks, and that new servers can sit for months before installation. The hearing was titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls.\"\n\nSources:\nhttps://www.foxbusiness.com/politics/huang-believes-computers-nvidia-chips-being-smuggled-china\nhttps://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #Nvidia #AIFactDesk",
+  "date": "Jan 10, 2027"
+ },
+ "old-38": {
+  "title": "AI Beat the Best Human Methods 45 Times",
+  "desc": "AI research: in FantasticML, a new benchmark led by UC Berkeley with Princeton, Stanford, CMU and MIT, at least one AI agent beat the best published human method on 45 of 48 open machine-learning research tasks.\n\nClaude Fable 5.2 scored 34.7 overall, ahead of the best human methods at 28.9. Caveats: it is a preprint, not peer reviewed; expert reviewers found most winning methods recombined existing techniques; the best agent scored below half marks on 37 of 48 tasks.\n\nDisclosure: this channel is made with help from Claude, whose maker Anthropic also makes the top-scoring AI in this test.\n\nSources:\nhttps://fantastic-ml.com/\nhttps://scienceunderway.com/articles/claude-and-gpt-agents-beat-human-ml-methods-mostly-by-recombining-ideas\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIResearch #AIFactDesk",
+  "date": "Jan 11, 2027"
+ },
+ "old-43": {
+  "title": "Hackers Used a Free AI Tool on the CIA and FBI",
+  "desc": "AI hacking: US officials believe China-linked hackers used Artex, a free open-source AI framework, to breach an unclassified CIA system, the FBI's National Crime Information Center and Agriculture Department networks, the New York Times reported on 4 December 2026.\n\nOfficials have not said whether sensitive data was stolen. An ODNI official said there were no disruptions to critical capabilities or classified systems. China's embassy called the accusations disinformation. Artex was published on GitHub in July 2026; Microsoft says several state-backed groups adopted it.\n\nSources:\nhttps://aiweekly.co/alerts/nyt-china-linked-hackers-used-open-source-ai-framework-artex-to-breach-cia-fbi\nhttps://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #CyberSecurity #AIFactDesk",
+  "date": "Jan 12, 2027"
+ },
+ "old-56": {
+  "title": "Britain's Top Spy Has a Warning About AI",
+  "desc": "AI safety: MI6 chief Blaise Metreweli warned at the Doha Forum on 5 December 2026 of \"potentially catastrophic\" AI risks, including rogue actors using AI for chemical, biological or autonomous weapons, attacks on critical infrastructure and undermining the cryptography behind the global economy.\n\nShe called recursive self-improvement \"imminent\" and asked developers to let independent evaluators test advanced models before release, to prioritise defenders, and to keep a human at the decision point. She also proposed AI crisis hotlines with China (AP via ABC News Australia, 6 Dec; Fortune, 7 Dec 2026).\n\nSources:\nhttps://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186\nhttps://fortune.com/2026/12/07/mi6-chief-metreweli-ai-crisis-hotlines-china/\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AISafety #AIFactDesk",
+  "date": "Jan 13, 2027"
+ },
+ "old-45": {
+  "title": "Amazon Pulled These AI Toys. Here's Why",
+  "desc": "AI toys warning: Amazon removed most child-targeted AI chatbot toys from its US store, including products from 8 brands, after safety tests, Newsweek and IBTimes UK reported on 3-4 December 2026.\n\nIn the US PIRG Education Fund's 2026 Trouble in Toyland tests, two of seven AI toys gave sexually explicit information and told testers where to find dangerous items. Responses came from adult testers. Amazon says brands selling AI-enabled toys must now be pre-approved and meet extra safety and privacy rules. ABC7 reports Walmart, Macy's and eBay also pulled AI chatbot toys. Tip: test any talking toy yourself before a child uses it.\n\nSources:\nhttps://newsweek.com/amazon-pulls-ai-toys-over-child-safety-concerns-12791459\nhttps://www.ibtimes.co.uk/amazon-removes-child-targeted-ai-chatbot-toys-1836775\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIToys #AIFactDesk",
+  "date": "Jan 14, 2027"
+ },
+ "old-48": {
+  "title": "The Word of the Year Is About AI Fakes",
+  "desc": "AI fakes: Oxford named \"slopaganda\" its Word of the Year for 2026: low-quality propaganda made with generative AI and widely spread online.\n\nOxford University Press says the word's usage frequency rose about 1,300% over the past year. The shortlist also included doomerism, microdrama and post-literate.\n\nSources:\nhttps://gizmodo.com/slopaganda-is-oxford-dictionaries-2026-word-of-the-year-2000847536\nhttps://www.techspot.com/news/114794-slopaganda-named-oxford-word-year-ai-generated-propaganda.html\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #Deepfakes #AIFactDesk",
+  "date": "Jan 15, 2027"
+ },
+ "old-39": {
+  "title": "Why YouTube Stopped Paying for Some AI Songs",
+  "desc": "AI music: YouTube announced on 4 December 2026 that fully AI-generated tracks are being cut out of its music subscription payouts. They can still earn ad revenue.\n\nYouTube is also rolling out a vocal likeness detection tool that scans for AI content imitating a participating artist's singing voice. The artist chooses whether to request removal or leave it up. YouTube has not said how it decides a track is fully AI.\n\nSources:\nhttps://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/\nhttps://www.ibtimes.co.uk/youtube-ai-music-subscription-payouts-voice-detection-1836900\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIMusic #AIFactDesk",
+  "date": "Jan 16, 2027"
+ },
+ "old-52": {
+  "title": "What Is Google Building for $17 Billion?",
+  "desc": "AI money: Google says it will invest $17 billion in a new data center campus in Columbia County, Georgia, near Augusta, announced on 2 December 2026.\n\nGoogle promises 450 long-term jobs and will help train 2,700 electricians with the IBEW over four years. Asked what the campus is for, Google's Will Conkling answered in one word: \"Compute.\" Google says it will pay for 100% of the power it uses (AJC; GPB News, 3 Dec 2026).\n\nSources:\nhttps://www.ajc.com/business/2026/12/google-17-billion-dollar-data-center-plan-georgia/\nhttps://www.gpb.org/news/2026/12/03/google-says-they-will-spend-17b-on-their-columbia-county-data-center\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIMoney #AIFactDesk",
+  "date": "Jan 17, 2027"
+ },
+ "old-42": {
+  "title": "$1.2 Billion for a Startup With 43 People",
+  "desc": "AI money: Discovery Loop, the new startup of former Google chief scientist Jeff Dean, raised a $1.2 billion seed round, announced 2 December 2026.\n\nRadical Ventures and Khosla Ventures led, with Lightspeed, Kleiner Perkins and Alphabet. More than 200 angels joined, including Geoffrey Hinton, Yann LeCun and Fei-Fei Li (per TechCrunch). The company has 43 employees and is a public benefit corporation; TechRepublic reports it aims to use AI agents that improve themselves, starting with AI research.\n\nSources:\nhttps://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/\nhttps://www.techrepublic.com/article/news-jeff-dean-discovery-loop-1-2-billion-seed/\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIStartups #AIFactDesk",
+  "date": "Jan 18, 2027"
+ },
+ "old-35": {
+  "title": "Europe Banned Apps That Fake Nude Photos",
+  "desc": "AI deepfakes: from 2 December 2026 the EU AI Act bans AI systems that create sexual or intimate images, videos or audio of real people without consent, including so-called nudify apps.\n\nThe ban covers companies that offer these apps in the EU and anyone who uses them for this purpose. Fines can reach €35 million or 7% of worldwide annual turnover. The Commission has also asked Google Play, Apple's App Store, Google Search and Meta for information about nudify apps on their platforms.\n\nSources:\nhttps://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en\nhttps://www.brusselstimes.com/2433296/eu-bans-non-consensual-ai-generated-nudes-amid-gender-violence-pushback\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #Deepfakes #AIFactDesk",
+  "date": "Jan 19, 2027"
+ },
+ "old-51": {
+  "title": "He Trusted a Fake Tendulkar. It Cost ₹1.25 Crore",
+  "desc": "Deepfake scam alert: a senior pediatrician in Meerut, India, says he lost about Rs 1.25 crore (roughly $135,000) after scammers showed him an AI deepfake video of Sachin Tendulkar promoting a gaming app investment, Amar Ujala and The420 reported on 7 December 2026.\n\nHe invested in instalments (Rs 5 lakh, Rs 10 lakh, Rs 54 lakh and more) before realising it was a fraud. He complained on the 1090 helpline; no FIR had been registered as of 7 December. The dollar figure is approximate. Tendulkar was not involved: his likeness was faked. Rule: no real celebrity promises guaranteed profits in a video ad. Check any investment app with your regulator before paying.\n\nSources:\nhttps://www.amarujala.com/uttar-pradesh/meerut/meerut-doctor-duped-of-1-25-crore-using-deepfake-video-of-sachin-tendulkar-lured-into-gaming-investment-2026-12-07\nhttps://the420.in/cyber-fraudsters-use-sachin-tendulkar-deepfake-video-to-cheat-meerut-doctor-of-rs-1-25-crore/\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIScams #AIFactDesk",
+  "date": "Jan 20, 2027"
+ },
+ "old-34": {
+  "title": "Every Image in This Cinema Film Is AI",
+  "desc": "AI movie: Gods Don't Give Gifts, a sci-fi film whose every image was made with generative AI, opened in a limited Los Angeles run, billed as the first major theatrical release of a fully AI feature.\n\nDirector Zack London says about 31 people worked on it, and the voices and music are human. It was produced by AI studio Fable, and a wider US theatrical release is announced for 22 January 2027.\n\nSources:\nhttps://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/\nhttps://futurism.com/artificial-intelligence/first-fully-ai-movie-mpa-academy-award.md\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIMovie #AIFactDesk",
+  "date": "Jan 21, 2027"
+ },
+ "old-37": {
+  "title": "Seconds of Your Voice Are Enough to Fake You",
+  "desc": "AI scam alert: the Philippine National Police warned on 4 December 2026 that criminals use AI to clone the voice of a relative or friend, fake an emergency and push victims to send money fast.\n\nPNP chief Police General Jose Melencio Nartatez Jr. said the PNP Anti-Cybercrime Group is investigating. Interpol has warned that scammers may need only a few seconds of recorded audio. Police advice: do not act on unexpected calls asking for money or personal details, even if the voice sounds familiar. Contact the person yourself on a separate, trusted channel first.\n\nSources:\nhttps://tribune.net.ph/2026/12/04/pnp-warns-public-vs-ai-powered-voice-cloning-scam\nhttps://maharlika.tv/pnp-warns-public-against-ai-powered-voice-cloning-scams-targeting-unsuspecting-victims/\n\nVoice: AI narration. Photos credited on screen.\nIf you want to stay one step ahead of AI, subscribe to @aifactdesk.\n#AI #AINews #AIScams #AIFactDesk",
+  "date": "Jan 22, 2027"
+ }
+}
